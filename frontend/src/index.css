@@ -22,9 +22,12 @@
 body {
     font-family: var(--font-body);
     color: var(--text-dark);
-    line-height: 1.6;
+    line-height: 1.7;
+    /* Increased for Thai character clarity */
     background-color: var(--white);
     overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 h1,
@@ -429,7 +432,8 @@ img {
     text-decoration: none;
     /* Remove underline */
     height: 100%;
-    /* Full height in grid */
+    display: flex;
+    flex-direction: column;
 }
 
 .service-card:hover {
@@ -439,8 +443,11 @@ img {
 }
 
 .service-img {
-    height: 220px;
+    aspect-ratio: 16 / 9;
+    width: 100%;
     overflow: hidden;
+    background-color: #eee;
+    /* Fallback color */
 }
 
 .service-img img {
@@ -456,6 +463,9 @@ img {
 
 .service-content {
     padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 .service-content h3 {
@@ -1078,7 +1088,9 @@ img {
         font-size: 0.9rem;
         right: calc(20px + env(safe-area-inset-right));
     }
-}/* Gallery Page Styles */
+}
+
+/* Gallery Page Styles */
 .gallery-page-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
