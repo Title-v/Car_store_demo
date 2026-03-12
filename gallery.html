@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ผลงานของเรา - Aumnuay Service</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lightbox CSS (optional for better viewing experience, but simple link is fine for now) -->
+    <style>
+        .gallery-page-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .gallery-card {
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .gallery-card-img {
+            height: 200px;
+            overflow: hidden;
+            background-color: #f0f0f0;
+        }
+
+        .gallery-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-card:hover .gallery-card-img img {
+            transform: scale(1.1);
+        }
+
+        .gallery-card-body {
+            padding: 15px;
+            text-align: center;
+            border-top: 2px solid var(--primary-color);
+        }
+
+        .gallery-card-title {
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .gallery-card-date {
+            font-size: 0.8rem;
+            color: #999;
+        }
+
+        @media (max-width: 1024px) {
+            .gallery-page-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .gallery-page-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-page-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>AUMNUAY <span>SERVICE</span></h1>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                    <li><a href="services.html">บริการของเรา</a></li>
+                    <li><a href="gallery.html" class="active">ผลงานของเรา</a></li>
+                    <li><a href="index.html#booking" class="btn-contact">ติดต่อเรา</a></li>
+                </ul>
+                <div class="mobile-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('images/portfolio.png');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center">
+            <h2 class="animate-fade-up">อู่อำนวยเซอร์วิส</h2>
+            <h1 class="animate-fade-up delay-100">บริการมาตรฐานศูนย์บริการ</h1>
+        </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="services-section" style="background-color: #f9f9f9; padding: 60px 0;">
+        <div class="container">
+            <div class="section-header text-center">
+                <h3 class="section-subtitle">GALLERY</h3>
+                <h2 class="section-title">ผลงานของเรา</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="gallery-page-grid">
+                <!-- Gallery Item 1 -->
+                <a href="gallery-details.html?id=1" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/oil_change.png" alt="เปลี่ยนน้ำมันเครื่อง Mini">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">งานเปลี่ยนถ่ายน้ำมันเครื่อง Mini Cooper S</h4>
+
+                    </div>
+                </a>
+
+                <!-- Gallery Item 2 -->
+                <a href="gallery-details.html?id=2" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/petchkasem_repair/citroen_ds3/suspension.png" alt="รับติดตั้งช่วงล่าง">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">งานติดตั้งช่วงล่าง สตรัทปรับเกลียว Eibach Pro Street S</h4>
+
+                    </div>
+                </a>
+
+                <!-- Gallery Item 3 -->
+                <a href="gallery-details.html?id=3" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/computer_check.png" alt="ซ่อม Mini">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">ตรวจเช็คเครื่องยนต์สตาร์ทไม่ติด</h4>
+
+                    </div>
+                </a>
+
+                <!-- Gallery Item 4 -->
+                <a href="gallery-details.html?id=4" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/petchkasem_repair/honda/install_accessories.jpg" alt="ร้านใส่ของแต่ง">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">งานติดตั้งค้ำหน้า</h4>
+
+                    </div>
+                </a>
+
+                <!-- Gallery Item 5 -->
+                <a href="gallery-details.html?id=5" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/petchkasem_repair/citroen_ds3/ignition.jpg" alt="เครื่องสั่น">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">เครื่องยนต์สั่นเดินไม่เรียบ</h4>
+
+                    </div>
+                </a>
+
+                <!-- Gallery Item 6 -->
+                <a href="gallery-details.html?id=6" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/suspension.png" alt="Work 6">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">เปลี่ยนโช๊ค Peugeot 207</h4>
+
+                    </div>
+                </a>
+
+                <!-- Gallery Item 7 -->
+                <a href="gallery-details.html?id=7" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/computer_check.png" alt="Work 7">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">วิเคราะห์ปัญหาเครื่องยนต์</h4>
+
+                    </div>
+                </a>
+
+                <!-- Gallery Item 8 -->
+                <a href="gallery-details.html?id=8" class="gallery-card">
+                    <div class="gallery-card-img">
+                        <img src="images/shop_front.png" alt="Work 8">
+                    </div>
+                    <div class="gallery-card-body">
+                        <h4 class="gallery-card-title">งานติดตั้งอุปกรณ์เสริม</h4>
+
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-widget">
+                    <h3>AUMNUAY <span>SERVICE</span></h3>
+                    <p>ศูนย์บริการรถยนต์ครบวงจร มุ่งมั่นให้บริการด้วยคุณภาพและความพึงพอใจของลูกค้าเป็นสำคัญ
+                        ดูแลรถของคุณเหมือนรถของเราเอง</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/people/Aumnuay-Service/100092533397702/" target="_blank"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-line"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-widget">
+                    <h3>เมนูลัด</h3>
+                    <ul>
+                        <li><a href="index.html">หน้าแรก</a></li>
+                        <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                        <li><a href="services.html">บริการของเรา</a></li>
+                        <li><a href="gallery.html">ผลงานของเรา</a></li>
+                        <li><a href="index.html#booking">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h3>ข้อมูลติดต่อ</h3>
+                    <ul class="contact-list">
+                        <li><a href="https://www.google.com/maps?q=Aumnuay+service+69" target="_blank"
+                                style="color: inherit; display: flex; gap: 10px; align-items: start;"><i
+                                    class="fa-solid fa-location-dot" style="margin-top: 5px;"></i> <span>อู่อำนวย
+                                    เพชรเกษม
+                                    69 ซอย อินทาปัจ 9/2
+                                    แขวงหลักสอง บางแค กรุงเทพมหานคร 10160</span></a>
+                        </li>
+                        <li><a href="tel:0813336440" style="color: inherit;"><i class="fa-solid fa-phone"></i>
+                                081-333-6440 ช่างอำนวย</a></li>
+                        <li><a href="tel:0928974547" style="color: inherit;"><i class="fa-solid fa-phone"></i>
+                                092-897-4547 ช่างไอซ์</a></li>
+                        <li><a href="tel:0654550583" style="color: inherit;"><i class="fa-solid fa-phone"></i>
+                                065-455-0583 ช่างพีม</a></li>
+                        <li><a href="https://www.facebook.com/people/Aumnuay-Service/100092533397702/" target="_blank"
+                                style="color: inherit;"><i class="fa-brands fa-facebook"></i> Aumnuay Service</a></li>
+                        <li><i class="fa-solid fa-clock"></i> จันทร์ - เสาร์: 08:30 - 17:30 น.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Aumnuay Service. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Phone Button -->
+    <a href="tel:0813336440" class="floating-phone-btn">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Use standard script from index or separate file
+        const menuToggle = document.querySelector('.mobile-menu-toggle');
+        const mainNav = document.querySelector('.main-nav ul');
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                mainNav.classList.toggle('active');
+            });
+
+            // Close menu when a link is clicked
+            const navLinks = document.querySelectorAll('.main-nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mainNav.classList.remove('active');
+                });
+            });
+        }
+    </script>
+</body>
+
+</html>

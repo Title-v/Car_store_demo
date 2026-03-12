@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บริการทั้งหมด - Aumnuay Service</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>AUMNUAY <span>SERVICE</span></h1>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">หน้าแรก</a></li>
+                    <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                    <li><a href="services.html" class="active">บริการของเรา</a></li>
+                    <li><a href="gallery.html">ผลงานของเรา</a></li>
+                    <li><a href="index.html#booking" class="btn-contact">ติดต่อเรา</a></li>
+                </ul>
+                <div class="mobile-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('images/shop_front.png');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center">
+            <h2 class="animate-fade-up">บริการของเรา</h2>
+            <h1 class="animate-fade-up delay-100">บริการทั้งหมด</h1>
+        </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h3 class="section-subtitle">Aumnuay Service</h3>
+                <h2 class="section-title">รายการบริการทั้งหมด</h2>
+                <div class="divider"></div>
+                <p style="max-width: 700px; margin: 0 auto; color: var(--text-light);">
+                    เราให้บริการดูแลรักษาและซ่อมบำรุงรถยนต์ครบวงจร โดยช่างผู้ชำนาญการและเครื่องมือที่ทันสมัย
+                </p>
+            </div>
+
+            <div class="services-grid" style="margin-top: 50px;">
+                <!-- Service 1 -->
+                <a href="service-oil.html" class="service-card">
+                    <div class="service-img">
+                        <img src="images/oil_change.png" alt="Oil Change">
+                    </div>
+                    <div class="service-content">
+                        <h3>เปลี่ยนถ่ายน้ำมันเครื่อง</h3>
+                        <p>ใช้น้ำมันเครื่องเกรดพรีเมียม ช่วยยืดอายุการใช้งานเครื่องยนต์</p>
+                        <div class="service-note">
+                            <i class="fa-solid fa-stopwatch"></i> นัดล่วงหน้า เสร็จภายใน 1 ชม.
+                        </div>
+                        <span class="read-more">รายละเอียด <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Service 2 -->
+                <a href="service-suspension.html" class="service-card">
+                    <div class="service-img">
+                        <img src="images/petchkasem_repair/citroen_ds3/suspension.png" alt="General Repair">
+                    </div>
+                    <div class="service-content">
+                        <h3>ซ่อมบำรุงช่วงล่าง</h3>
+                        <p>ตรวจเช็คและซ่อมช่วงล่าง เบรก โช๊คอัพ เพื่อความปลอดภัยในการขับขี่</p>
+                        <span class="read-more">รายละเอียด <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Service 3 -->
+                <a href="service-engine.html" class="service-card">
+                    <div class="service-img">
+                        <img src="images/computer_check.png" alt="Engine Check">
+                    </div>
+                    <div class="service-content">
+                        <h3>ตรวจเช็คเครื่องยนต์</h3>
+                        <p>วิเคราะห์ปัญหาระบบเครื่องยนต์ด้วยคอมพิวเตอร์ที่ทันสมัย</p>
+                        <span class="read-more">รายละเอียด <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Example Service 4 (Placeholder for future expansion) -->
+                <!-- You can duplicate this block to add more services -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>พร้อมรับบริการซ่อมบำรุงรถยนต์?</h2>
+                <p>จองคิวล่วงหน้าได้เลยวันนี้ การันตีคิวงาน ไม่ต้องรอนาน</p>
+                <div class="cta-buttons">
+                    <a href="tel:0813336440" class="btn-white"><i class="fa-solid fa-phone"></i> โทรจองคิว
+                        081-333-6440</a>
+                    <a href="https://www.facebook.com/people/Aumnuay-Service/100092533397702/" target="_blank"
+                        class="btn-outline-white"><i class="fa-brands fa-facebook"></i> จองคิวผ่าน Facebook</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-widget">
+                    <h3>AUMNUAY <span>SERVICE</span></h3>
+                    <p>ศูนย์บริการรถยนต์ครบวงจร มุ่งมั่นให้บริการด้วยคุณภาพและความพึงพอใจของลูกค้าเป็นสำคัญ
+                        ดูแลรถของคุณเหมือนรถของเราเอง</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/people/Aumnuay-Service/100092533397702/" target="_blank"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-line"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-widget">
+                    <h3>เมนูลัด</h3>
+                    <ul>
+                        <li><a href="index.html">หน้าแรก</a></li>
+                        <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                        <li><a href="services.html">บริการของเรา</a></li>
+                        <li><a href="index.html#booking">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h3>ข้อมูลติดต่อ</h3>
+                    <ul class="contact-list">
+                        <li><a href="https://www.google.com/maps?q=Aumnuay+service+69" target="_blank"
+                                style="color: inherit; display: flex; gap: 10px; align-items: start;"><i
+                                    class="fa-solid fa-location-dot" style="margin-top: 5px;"></i> <span>อู่อำนวย
+                                    เพชรเกษม
+                                    69 ซอย อินทาปัจ 9/2
+                                    แขวงหลักสอง บางแค กรุงเทพมหานคร 10160</span></a>
+                        </li>
+                        <li><a href="tel:0813336440" style="color: inherit;"><i class="fa-solid fa-phone"></i>
+                                081-333-6440 ช่างอำนวย</a></li>
+                        <li><a href="tel:0928974547" style="color: inherit;"><i class="fa-solid fa-phone"></i>
+                                092-897-4547 ช่างไอซ์</a></li>
+                        <li><a href="tel:0654550583" style="color: inherit;"><i class="fa-solid fa-phone"></i>
+                                065-455-0583 ช่างพีม</a></li>
+                        <li><a href="https://www.facebook.com/people/Aumnuay-Service/100092533397702/" target="_blank"
+                                style="color: inherit;"><i class="fa-brands fa-facebook"></i> Aumnuay Service</a></li>
+                        <li><i class="fa-solid fa-clock"></i> จันทร์ - เสาร์: 08:30 - 17:30 น.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Aumnuay Service. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Phone Button -->
+    <a href="tel:0813336440" class="floating-phone-btn">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Use standard script from index or separate file
+        const menuToggle = document.querySelector('.mobile-menu-toggle');
+        const mainNav = document.querySelector('.main-nav ul');
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                mainNav.classList.toggle('active');
+            });
+
+            // Close menu when a link is clicked
+            const navLinks = document.querySelectorAll('.main-nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mainNav.classList.remove('active');
+                });
+            });
+        }
+    </script>
+</body>
+
+</html>
